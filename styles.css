@@ -79,6 +79,17 @@ details p { margin: .8rem 0 0; max-width: 74ch; }
   .masthead nav, .hero-image, .checklist button, .skip { display: none; }
   .shell { width: 100%; }
 }
+.checklist-actions { display: flex; align-items: baseline; flex-wrap: wrap; gap: .65rem 1rem; }
+.print-button { padding: .5rem; border: 0; background: transparent; color: var(--pine); text-decoration: underline; }
+.print-notes { display: none; }
+@media print {
+  body { background: white; color: black; }
+  body main > section:not(#questions), .site-footer, #copy-status, #manual-copy { display: none; }
+  .check-section, .checklist { background: white; padding: 1rem 0; }
+  .check-section .split { display: block; }
+  .checklist label:not(.selected-question), .checklist input { display: none; }
+  .print-notes { display: block; margin-top: 1rem; }
+}
 
 .quote-form fieldset { min-width: 0; padding: 1rem 1.25rem 0; }
 .quote-form legend { padding: 0 .25rem; color: var(--pine); }

@@ -34,7 +34,7 @@ export function Checklist() {
   return <div className="checklist">
     <fieldset>
       <legend>Questions for the provider</legend>
-      {questions.map((line, index) => <label key={line}>
+      {questions.map((line, index) => <label key={line} className={selected[index] ? "selected-question" : undefined}>
         <input type="checkbox" checked={selected[index]} onChange={(event) => {
           const value = event.target.checked;
           setSelected(previous => previous.map((state, i) => i === index ? value : state));
@@ -43,7 +43,15 @@ export function Checklist() {
         }} />{line}
       </label>)}
     </fieldset>
-    <button type="button" className="button" onClick={copy}>Copy selected questions</button>
+    <div className="checklist-actions">
+      <button type="button" className="button" onClick={copy}>Copy selected questions</button>
+      <button type="button" className="print-button" onClick={() => window.print()}>Print call sheet</button>
+    </div>
+    <div className="print-notes" aria-hidden="true">
+      <p>Provider ________________________________________</p>
+      <p>Earliest opening _________________________________</p>
+      <p>Callback date ____________________________________</p>
+    </div>
     <p id="copy-status" className="small" role="status">{status}</p>
     {manual && <textarea id="manual-copy" aria-label="Selected questions to copy" readOnly value={manual} onFocus={(event) => event.target.select()} />}
   </div>;
