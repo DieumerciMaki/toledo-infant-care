@@ -35,3 +35,27 @@ copyButton.addEventListener("click", async () => {
     status.textContent = "Select and copy the questions below.";
   }
 });
+
+const quoteForm = document.querySelector("#quote-form");
+const quoteResult = document.querySelector("#quote-result");
+const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+
+quoteForm.hidden = false;
+quoteForm.addEventListener("input", () => {
+  quoteResult.value = "";
+});
+quoteForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const fields = new FormData(quoteForm);
+  const summaries = ["first", "second"].map((key) => {
+    const amount = Math.round(Number(fields.get(key + "-price")) * 100);
+    const fees = Math.round(Number(fields.get(key + "-fees")) * 100);
+    const recurring = amount * (fields.get(key + "-period") === "week" ? 52 : 12);
+    return { monthly: recurring / 1200, firstYear: (recurring + fees) / 100 };
+  });
+  quoteResult.value = summaries.map(({ monthly, firstYear }, i) =>
+    (i === 0 ? "First provider" : "Second provider") + " · " +
+    dollars.format(monthly) + " average per month · " +
+    dollars.format(firstYear) + " in the first year"
+  ).join("\n");
+});

@@ -79,3 +79,10 @@ details p { margin: .8rem 0 0; max-width: 74ch; }
   .masthead nav, .hero-image, .checklist button, .skip { display: none; }
   .shell { width: 100%; }
 }
+
+.quote-form fieldset { min-width: 0; padding: 1rem 1.25rem 0; }
+.quote-form legend { padding: 0 .25rem; color: var(--pine); }
+.quote-form label { align-items: center; justify-content: space-between; }
+.quote-form input, .quote-form select { width: 9rem; max-width: 54%; padding: .4rem; border: 1px solid var(--rule); background: #fffdf8; font: inherit; color: var(--ink); }
+.quote-result { display: block; margin-block: .85rem; white-space: pre-line; }
+.quote-result:empty { display: none; }

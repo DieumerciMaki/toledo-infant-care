@@ -18,6 +18,7 @@
       <a href="#find">Find care</a>
       <a href="#costs">Help with costs</a>
       <a href="#questions">What to ask</a>
+      <a href="#compare">Compare quotes</a>
     </nav>
   </header>
   <main id="main">
@@ -96,6 +97,30 @@
       </div>
     </section>
 
+    <section class="steps shell" id="compare" aria-labelledby="compare-title">
+      <div class="section-heading">
+        <h2 id="compare-title">Compare two quotes</h2>
+        <p>Enter two prices before you pay a deposit. Monthly averages use 52 weeks over 12 months. Enter recurring charges for the same care schedule.</p>
+      </div>
+      <form id="quote-form" class="quote-form" hidden>
+        <div class="routes">
+          <fieldset><legend>First provider</legend>
+            <label>Recurring price ($)<input name="first-price" type="number" min="0" max="100000" step=".01" required></label>
+            <label>Billing period<select name="first-period"><option value="week">Weekly</option><option value="month">Monthly</option></select></label>
+            <label>One-time fees ($)<input name="first-fees" type="number" min="0" max="100000" step=".01" value="0" required></label>
+          </fieldset>
+          <fieldset><legend>Second provider</legend>
+            <label>Recurring price ($)<input name="second-price" type="number" min="0" max="100000" step=".01" required></label>
+            <label>Billing period<select name="second-period"><option value="week">Weekly</option><option value="month">Monthly</option></select></label>
+            <label>One-time fees ($)<input name="second-fees" type="number" min="0" max="100000" step=".01" value="0" required></label>
+          </fieldset>
+        </div>
+        <button type="submit" class="button">Compare costs</button>
+        <output id="quote-result" class="quote-result" aria-live="polite"></output>
+        <p class="small">Estimates assume a full year at the quoted rate, including the fees entered. Your numbers stay on this page.</p>
+      </form>
+      <noscript><p>Multiply weekly prices by 52 or monthly prices by 12, then add any one-time fees to compare the first year.</p></noscript>
+    </section>
     <section class="faq shell" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions parents ask</h2>
       <details><summary>Does a listing mean there’s an infant opening?</summary><p>Call to check. Confirm the start date, the age your baby will be at enrollment, and whether the schedule you need is available. Ask when to follow up if there’s a waitlist.</p></details>
