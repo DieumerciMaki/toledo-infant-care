@@ -7,11 +7,11 @@ export default function Home() {
       <section className="hero shell" aria-labelledby="title">
         <div className="intro">
           <p className="location">Toledo &amp; Lucas County, Ohio</p>
-          <h1 id="title">Find infant care <em>in Toledo.</em></h1>
+          <h1 id="title">Find infant care <span>in Toledo.</span></h1>
           <p className="lede">See where to look for licensed infant care, what to ask about openings, and who can help you pay for it.</p>
           <div className="hero-actions">
-            <a className="button" href="#find">Start your search <span aria-hidden="true">↓</span></a>
-            <a className="link" href={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/waitlists/"}>If programs are full <span aria-hidden="true">→</span></a>
+            <a className="button" href="#find">Start your search</a>
+            <a className="link" href={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/waitlists/"}>If programs are full</a>
           </div>
         </div>
         <HeroPhoto />
@@ -26,18 +26,18 @@ export default function Home() {
           <article>
             <h3>Search licensed programs</h3>
             <p>In Ohio Child Care Search, select <strong>Lucas County</strong> or enter your ZIP code. Compare centers and family child care homes, review inspection reports, and call to confirm the age range and openings.</p>
-            <a className="link" href="https://childcaresearch.ohio.gov/">Open Ohio Child Care Search <span aria-hidden="true">↗</span></a>
+            <a className="link" href="https://childcaresearch.ohio.gov/">Open Ohio Child Care Search</a>
           </article>
           <article>
             <h3>Talk to someone in Toledo</h3>
             <p>YWCA of Northwest Ohio offers free referrals. Have your start date, your baby’s age at that date, your schedule and the areas you can travel to ready.</p>
-            <a className="link" href="tel:+14192555519">Call YWCA at 419-255-5519 <span aria-hidden="true">↗</span></a>
+            <a className="link" href="tel:+14192555519">Call YWCA at 419-255-5519</a>
             <p className="small">Monday to Friday, 8:30 a.m.–5 p.m. <a href="https://www.ywcanwo.org/child-care-resource-referral">Referral details</a></p>
           </article>
         </div>
         <aside className="local-note" data-reveal>
           <p>The Ohio Department of Children and Youth estimated that Lucas County needed <strong>680 more licensed slots for children under two</strong>. Start your search early and ask each provider when its next infant spot may open.</p>
-          <a href="https://dam.assets.ohio.gov/image/upload/v1794946615/childrenandyouth.ohio.gov/For%20Partners%20and%20Providers/Ohio_Child_Care_Needs_Assessment_-_06.02.26_Approved.pdf#page=29">2026 Ohio needs assessment, Appendix B ↗</a>
+          <a href="https://dam.assets.ohio.gov/image/upload/v1794946615/childrenandyouth.ohio.gov/For%20Partners%20and%20Providers/Ohio_Child_Care_Needs_Assessment_-_06.02.26_Approved.pdf#page=29">2026 Ohio needs assessment, Appendix B</a>
         </aside>
       </section>
 
@@ -60,12 +60,12 @@ export default function Home() {
           <article>
             <h3>Check benefits and apply</h3>
             <p>Use Ohio Benefits to apply. If your household income is above the limit for Publicly Funded Child Care, ask the county about the <a href="https://childrenandyouth.ohio.gov/for-families/early-care-education/child-care-choice-program">Child Care Choice voucher</a>.</p>
-            <a className="link" href="https://benefits.ohio.gov/">Go to Ohio Benefits <span aria-hidden="true">↗</span></a>
+            <a className="link" href="https://benefits.ohio.gov/">Go to Ohio Benefits</a>
           </article>
           <article>
             <h3>Get help from the county</h3>
             <p>See the child care section in the Lucas County resource guide for program details and application options.</p>
-            <a className="link" href="https://lucascountyoh.gov/DocumentCenter/View/77361/LCDJFS-Resource-Guide-PDF#page=7">Read the Lucas County guide <span aria-hidden="true">↗</span></a>
+            <a className="link" href="https://lucascountyoh.gov/DocumentCenter/View/77361/LCDJFS-Resource-Guide-PDF#page=7">Read the Lucas County guide</a>
           </article>
         </div>
       </section>

@@ -42,7 +42,6 @@
 .checklist { border-radius: .35rem; box-shadow: 0 12px 30px #23392c12; }
 .checklist label:focus-within { background: #e5ecdF; }
 .button { border-radius: .28rem; }
-.button span, .link span { display: inline-block; }
 .faq details[open] { padding-bottom: 1.25rem; }
 .faq summary:hover { color: #235640; }
 .waitlist { padding-block: clamp(2rem, 7vw, 6rem); }
@@ -56,7 +55,9 @@
 @media (max-width: 760px) {
   .hero-frame { aspect-ratio: 1.48; border-bottom-right-radius: 2.5rem; }
   .hero .intro { padding-top: 0; }
-  .masthead nav { column-gap: 1rem; row-gap: .4rem; }
+  .masthead nav { column-gap: 1rem; row-gap: .125rem; }
+  .masthead nav a { display: flex; align-items: center; min-height: 2rem; }
+  .hero-actions .link, .print-button { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .hero-actions { align-items: center; gap: .75rem 1rem; }
 }
 
@@ -69,12 +70,11 @@
   html { scroll-behavior: smooth; }
   .hero-frame { animation: photo-in 650ms cubic-bezier(.22,.61,.36,1) both; }
   @keyframes photo-in { from { opacity: .4; clip-path: inset(6% 0 0); } to { opacity: 1; clip-path: inset(0); } }
-  .button, .button span, .link span, .hero-frame::after { transition: transform 180ms ease, background-color 180ms ease, opacity 180ms ease; }
+  .button, .hero-frame::after { transition: transform 180ms ease, background-color 180ms ease, opacity 180ms ease; }
   .button:active { transform: scale(.98); }
 
   @media (hover: hover) and (pointer: fine) {
     .hero-frame:hover::after { opacity: 1; }
-    .button:hover span, .link:hover span { transform: translate(.2em, -.08em); }
   }
 
   @supports (animation-timeline: scroll()) {

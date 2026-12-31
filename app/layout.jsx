@@ -18,7 +18,7 @@ export default function Layout({ children }) {
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="masthead shell">
-          <a className="brand" href={sitePath + "/"}><span className="mark" aria-hidden="true">✳</span> Toledo Care Guide</a>
+          <a className="brand" href={sitePath + "/"}>Toledo Care Guide</a>
           <nav aria-label="Main navigation">
             <a href={sitePath + "/#find"}>Find care</a>
             <a href={sitePath + "/#questions"}>What to ask</a>
@@ -29,7 +29,7 @@ export default function Layout({ children }) {
         {children}
         <footer className="shell site-footer">
           <div><strong>Toledo Care Guide</strong><p>Independent resource for families in Lucas County.</p></div>
-          <a className="link" href={sitePath + "/#find"}>Find licensed care <span aria-hidden="true">↗</span></a>
+          <a className="link" href={sitePath + "/#find"}>Find licensed care</a>
         </footer>
         <SectionReveals />
       </body>
