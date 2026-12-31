@@ -31,6 +31,7 @@ h1 { margin: .7rem 0 1.15rem; font-size: clamp(3rem, 6.2vw, 5.5rem); letter-spac
 h2 { font-size: clamp(2.1rem, 4vw, 3.65rem); letter-spacing: -.04em; }
 h3 { font-size: 1.65rem; line-height: 1.15; }
 p { margin: .65rem 0 1.2rem; }
+main p { max-inline-size: 68ch; text-wrap: pretty; }
 .lede { max-width: 35ch; font-size: clamp(1rem, 1.5vw, 1.19rem); color: var(--muted); }
 .hero-image { width: 100%; aspect-ratio: 1.19; object-fit: cover; object-position: 48% 44%; display: block; border-radius: .3rem; background: #d9cdbc; }
 .button { display: inline-flex; gap: 1rem; align-items: center; min-height: 2.8rem; padding: .65rem 1.1rem; background: var(--pine); color: #fffdf8; border: 1px solid var(--pine); border-radius: .2rem; font-weight: 650; font-size: .91rem; text-decoration: none; }
@@ -44,7 +45,7 @@ p { margin: .65rem 0 1.2rem; }
 .routes article + article { border-left: 1px solid var(--rule); padding-inline: 2rem 0; }
 .link { font-weight: 650; color: var(--pine); }
 .small { font-size: .83rem; }
-.local-note { padding: 1.25rem 1.5rem; background: #ebe6d6; border-inline-start: 3px solid #798671; color: var(--ink); display: flex; align-items: center; gap: 1.5rem; }
+.local-note { padding: 1.25rem 1.5rem; background: #ebe6d6; color: var(--ink); display: flex; align-items: center; gap: 1.5rem; }
 .local-note p { margin: 0; flex: 1; }
 .local-note a { font-size: .85rem; }
 .check-section { padding: 4.3rem 0; background: #dce5d6; }
